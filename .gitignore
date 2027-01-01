@@ -1,0 +1,7 @@
+data/
+*.sqlite3*
+*.xlsx
+*.xls
+__pycache__/
+.venv/
+.streamlit/secrets.toml

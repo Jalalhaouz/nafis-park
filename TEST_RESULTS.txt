@@ -1,0 +1,25 @@
+test_directory (test_core.TestCore.test_directory) ... ok
+test_excel (test_core.TestCore.test_excel) ... ok
+test_literal_search (test_core.TestCore.test_literal_search) ... ok
+test_ocr_parser (test_core.TestCore.test_ocr_parser) ... ok
+test_phone (test_core.TestCore.test_phone) ... ok
+test_plate_normalization (test_core.TestCore.test_plate_normalization) ... ok
+test_validation (test_core.TestCore.test_validation) ... ok
+test_concurrent_insert (test_core.TestStore.test_concurrent_insert) ... ok
+test_duplicates_and_regions (test_core.TestStore.test_duplicates_and_regions) ... ok
+test_enrich_ambiguity (test_core.TestStore.test_enrich_ambiguity) ... ok
+test_legacy_migration (test_core.TestStore.test_legacy_migration) ... ok
+test_lockout (test_core.TestStore.test_lockout) ... ok
+test_permissions (test_core.TestStore.test_permissions) ... ok
+test_replace_rollback_and_archive (test_core.TestStore.test_replace_rollback_and_archive) ... ok
+test_restore_conflict (test_core.TestStore.test_restore_conflict) ... ok
+test_stale_edit_and_restore (test_core.TestStore.test_stale_edit_and_restore) ... ok
+test_sync_backup (test_core.TestStore.test_sync_backup) ... ok
+test_login_and_register (test_ui.TestUI.test_login_and_register) ... 2027-01-01 14:41:23.914 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2027-01-01 14:41:24.563 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 2.448s
+
+OK
